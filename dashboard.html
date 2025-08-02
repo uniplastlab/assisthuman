@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Portal Dashboard</h2>
+        </div>
+        <div class="nav-links">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="profile.html">Profile</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+        <div class="user-info">
+            <span id="welcomeUser">Welcome, User!</span>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="dashboard-header">
+            <h1>Dashboard</h1>
+            <p>Welcome to your personal dashboard</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3>Recent Activity</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <span class="activity-time">2 hours ago</span>
+                        <span class="activity-desc">Profile updated</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-time">1 day ago</span>
+                        <span class="activity-desc">Login successful</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-time">3 days ago</span>
+                        <span class="activity-desc">Password changed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Quick Stats</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">24</div>
+                        <div class="stat-label">Total Logins</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label">Days Active</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Profile Updates</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Quick Actions</h3>
+                <div class="actions-list">
+                    <button class="action-btn" onclick="location.href='profile.html'">
+                        Edit Profile
+                    </button>
+                    <button class="action-btn" onclick="changePassword()">
+                        Change Password
+                    </button>
+                    <button class="action-btn" onclick="downloadData()">
+                        Download Data
+                    </button>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>System Status</h3>
+                <div class="status-list">
+                    <div class="status-item">
+                        <span class="status-indicator online"></span>
+                        <span>Server Status: Online</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-indicator online"></span>
+                        <span>Database: Connected</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-indicator online"></span>
+                        <span>Services: Running</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

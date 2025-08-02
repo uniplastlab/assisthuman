@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Portal Dashboard</h2>
+        </div>
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+        <div class="user-info">
+            <span id="welcomeUser">Welcome, User!</span>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="profile-header">
+            <h1>User Profile</h1>
+            <p>Manage your account information</p>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-card">
+                <div class="profile-avatar">
+                    <div class="avatar-circle">
+                        <span id="avatarInitials">JD</span>
+                    </div>
+                    <button class="change-avatar-btn">Change Avatar</button>
+                </div>
+
+                <form id="profileForm" class="profile-form">
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name:</label>
+                                <input type="text" id="firstName" name="firstName" value="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name:</label>
+                                <input type="text" id="lastName" name="lastName" value="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" value="john.doe@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" value="+1 (555) 123-4567">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Account Settings</h3>
+                        <div class="form-group">
+                            <label for="username">Username:</label>
+                            <input type="text" id="usernameProfile" name="username" value="admin" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="role">Role:</label>
+                            <select id="role" name="role">
+                                <option value="admin" selected>Administrator</option>
+                                <option value="user">Standard User</option>
+                                <option value="guest">Guest</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timezone">Timezone:</label>
+                            <select id="timezone" name="timezone">
+                                <option value="EST" selected>Eastern Standard Time</option>
+                                <option value="PST">Pacific Standard Time</option>
+                                <option value="CST">Central Standard Time</option>
+                                <option value="MST">Mountain Standard Time</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Preferences</h3>
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="emailNotifications" checked>
+                                <span class="checkmark"></span>
+                                Email Notifications
+                            </label>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="pushNotifications" checked>
+                                <span class="checkmark"></span>
+                                Push Notifications
+                            </label>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="marketingEmails">
+                                <span class="checkmark"></span>
+                                Marketing Emails
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Save Changes</button>
+                        <button type="button" class="btn-secondary" onclick="resetForm()">Reset</button>
+                        <button type="button" class="btn-danger" onclick="changePassword()">Change Password</button>
+                    </div>
+                </form>
+                
+                <div id="profile-message" class="success-message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
